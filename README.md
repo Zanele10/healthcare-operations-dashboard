@@ -28,11 +28,13 @@ This project addresses these challenges by developing an interactive dashboard t
 
 **Dataset:** Synthea Synthetic Healthcare Dataset
 
-Synthea is an open-source synthetic patient generator that produces realistic but artificial healthcare records.
+**Source:** [Official Synthea Downloads Page](https://synthetichealth.github.io/downloads.html)
 
-The dataset was used for portfolio and analytical purposes. No confidential employer, client or real patient information was used.
+Synthea is an open-source synthetic patient generator developed by The MITRE Corporation. It produces realistic but artificial healthcare records for research, testing and analytical purposes.
 
-**Data source:** [Synthea on GitHub](https://github.com/synthetichealth/synthea)
+The dataset used in this project contains synthetic patient and healthcare encounter information.
+
+No real patient records or confidential organisational data were used.
 
 ## Tools & Technologies
 
